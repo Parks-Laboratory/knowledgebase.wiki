@@ -1,12 +1,10 @@
-continuous integration
-	automates testing
-	requires changed code to pass tests before they can be merged into branch
-branch
-	git branch d <branch>
-		to delete branch, make sure to merge first, then push to remove
-	git push <remote name e.g. origin> delete <remote branch name>
+```
+branch 
+	git branch d <branch>  
+		to delete branch, make sure to merge first, then push to remove  
+	git push <remote name e.g. origin> delete <remote branch name>  
 		delete remote branch
-	rename git branch locally and remotely
+	Rename git branch locally and remotely:
 		git branch m old_branch new_branch         # Rename branch locally
 		git push origin :old_branch                 # Delete the old branch
 		git push --set-upstream origin new_branch   # Push the new branch, set local branch to track the new remote
@@ -65,3 +63,4 @@ revert
 	that is to be undone (Github desktop has a copySHA button for every commit)
 status
 	compare uncommited changes to local repository
+```

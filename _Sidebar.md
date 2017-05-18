@@ -1,5 +1,9 @@
 - BASH
-	- [[bash_notes]]
+	- [[bash commands]]
+	- [[bash functions]]
+	- [[IO in shell]]
+	- Bash commands
+		- [[programs]]
 - Condor
 	- [[Anatomy of a log file]]
 	- [[Condor CLI]]
@@ -11,4 +15,4 @@
 - PLINK
 	- [[PLINK covariate file format]]
 - R
-	- [[R_notes]]
+	- [[R functions]]

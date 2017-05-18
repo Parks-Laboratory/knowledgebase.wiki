@@ -11,7 +11,7 @@ def createIndexFile(startpath, indexFile):
 			indexFile.write('{}- {}\n'.format(indent, os.path.basename(root)))
 			subindent = '\t' * (level + 1)
 			for f in files:
-				indexFile.write('{}- [{}]({})\n'.format(subindent, f[:-3], f[:-3]))
+				indexFile.write('{}- [[{}]]({})\n'.format(subindent, f[:-3], f[:-3]))
 
 indexFile = open('_Sidebar.md', 'w')
 createIndexFile(".", indexFile)

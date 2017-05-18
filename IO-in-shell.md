@@ -1,3 +1,4 @@
+```
 Operators
 	|
 		pipe output from previous command to input of next command
@@ -18,3 +19,4 @@ Operators
 	Notes:
 		attempting redirection to a filename that is a number will cause
 		the number to be interpreted as a file descriptor
+```

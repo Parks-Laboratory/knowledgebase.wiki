@@ -1,44 +1,46 @@
 ```
-		SELECT
-			Retrieve data from database
-			Usage: 	SELECT <column1_name>, <column2_name>
-					(or) *  (for all columns)
-					FROM <table_name>
-					(or) <view_name>
+Primary operations:
+	SELECT
+		Retrieve data from database
+		Usage: 	SELECT <column1_name>, <column2_name>
+				(or) *  (for all columns)
+				FROM <table_name>
+				(or) <view_name>
 
-			Inner Join: Select only rows from <left_table> and <right_table> where last condition is true
-				SELECT <left_table>.<columnA>, <right_table>.<columnB>,...,<right_table>.<columnZ>
-				FROM <left_table>
-				INNER JOIN <right_table>
-				ON <left_table>.<key_colulmnA> = <right_table>.<key_colulmnB>
+		Inner Join: Select only rows from <left_table> and <right_table> where last condition is true
+			SELECT <left_table>.<columnA>, <right_table>.<columnB>,...,<right_table>.<columnZ>
+			FROM <left_table>
+			INNER JOIN <right_table>
+			ON <left_table>.<key_colulmnA> = <right_table>.<key_colulmnB>
 
-			Left Outer-Join (Syntax: LEFT OUTER JOIN): Similar to inner join, but include ALL rows in
-				<left_table>. Where <left_table>.<key_colulmnA> has no
-				corresponding value in <right_table>, insert NULL for
-				all <right_table> columns
+		Left Outer-Join (Syntax: LEFT OUTER JOIN): Similar to inner join, but include ALL rows in
+			<left_table>. Where <left_table>.<key_colulmnA> has no
+			corresponding value in <right_table>, insert NULL for
+			all <right_table> columns
 
-			Right Outer-Join (Syntax: RIGHT OUTER JOIN): Converse of Left Outer-Join. Instead, include
-				all rows from <right_table>
+		Right Outer-Join (Syntax: RIGHT OUTER JOIN): Converse of Left Outer-Join. Instead, include
+			all rows from <right_table>
 
-			Full Outer-Join (Syntax: FULL OUTER JOIN): Union of Left and Right Outer-Joins;
-				include all rows, regardless of matching.
+		Full Outer-Join (Syntax: FULL OUTER JOIN): Union of Left and Right Outer-Joins;
+			include all rows, regardless of matching.
 
-		UPDATE
-			Modify one or more existing rows
-				Can update one or more columns of each row
-			Usage:	UPDATE <table_name>
-					SET <column1_name> = '<new_value>' 	(w/o WHERE would set all values in <column1_name> to <new_value)
-					WHERE <column2_name> = '<value>'	(limits rows affected)
-		INSERT
-			Create one or more new rows
-			Usage: 	INSERT INTO <table_name>
-					(<column1_name>, column2_name, column3_name)
-					VALUES( 'column1_value', 'column2_value', 'column3_value')
-		DELETE
-			Remove one or more existing rows
-			Usage:	DELETE
-					FROM <table_name>	(w/o WHERE, would delete all rows)
-					WHERE <column_name> = '<column_value>'
+	UPDATE
+		Modify one or more existing rows
+			Can update one or more columns of each row
+		Usage:	UPDATE <table_name>
+				SET <column1_name> = '<new_value>' 	(w/o WHERE would set all values in <column1_name> to <new_value)
+				WHERE <column2_name> = '<value>'	(limits rows affected)
+	INSERT
+		Create one or more new rows
+		Usage: 	INSERT INTO <table_name>
+				(<column1_name>, column2_name, column3_name)
+				VALUES( 'column1_value', 'column2_value', 'column3_value')
+	DELETE
+		Remove one or more existing rows
+		Usage:	DELETE
+				FROM <table_name>	(w/o WHERE, would delete all rows)
+				WHERE <column_name> = '<column_value>'
+
 Other:
 	Casting, grouping:
 		Brackets, []

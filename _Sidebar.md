@@ -1,4 +1,5 @@
 - BASH
+	- [[bash_notes]]
 - Condor
 	- [[Anatomy of a log file]]
 	- [[Condor CLI]]
@@ -7,7 +8,6 @@
 	- [[SQL]]
 - Git
 	- [[Git CLI]]
-	- [[Misc. Git info]]
 - PLINK
 	- [[PLINK covariate file format]]
 - R

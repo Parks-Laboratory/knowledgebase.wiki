@@ -2,5 +2,4 @@
 
 The goal is to have a central location to share knowledge, be it details of a file format, steps taken to solving a bug, or anything else that would benefit others in the lab.
 
-Python script to automatically generate the Wiki's sidebar/table of contents.
-https://github.com/bitmovin/github_wiki_index
+Use [this Python script](https://github.com/bitmovin/github_wiki_index) on a local (i.e. after doing `git clone`) version of Wiki to automatically generate the Wiki's sidebar/table of contents.

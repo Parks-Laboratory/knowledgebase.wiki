@@ -2,8 +2,6 @@
 	- [[bash commands]]
 	- [[bash functions]]
 	- [[IO in shell]]
-	- Bash commands
-		- [[programs]]
 - Condor
 	- [[Anatomy of a log file]]
 	- [[Condor CLI]]

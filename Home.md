@@ -1,3 +1,6 @@
 ## Welcome to the Parks Lab knowledgebase wiki!
 
 The goal is to have a central location to share knowledge, be it details of a file format, steps taken to solving a bug, or anything else that would benefit others in the lab.
+
+Python script to automatically generate the Wiki's sidebar/table of contents.
+https://github.com/bitmovin/github_wiki_index

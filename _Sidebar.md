@@ -1,11 +1,14 @@
+- BASH
 - Condor
 	- [[Anatomy of a log file]]
 	- [[Condor CLI]]
 - Database
-	- MSSMS
-		- [[MSSMS Tools]]
-	- SQL
+	- [[MSSMS Tools]]
+	- [[SQL]]
 - Git
 	- [[Git CLI]]
+	- [[Misc. Git info]]
 - PLINK
 	- [[PLINK covariate file format]]
+- R
+	- [[R_notes]]

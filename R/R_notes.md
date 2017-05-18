@@ -1,3 +1,4 @@
+```
 base:
 	c(<comma-separated-list>)
 		Coercses items into a list
@@ -152,3 +153,4 @@ Control flow:
 		statement3
 	} else
 		statement4
+```

@@ -1,3 +1,4 @@
+```
 awk
 	In a file with columns separated by whitespace, print value of jth column
 	for the row where the ith column has value x
@@ -81,3 +82,4 @@ PATH variable
 	cgottsacker@PARKSLAB /cygdrive/e/condor_tools
 	$ log_summary.sh
 	Usage: ./log_summary.sh path/to/chtc/log_file
+```

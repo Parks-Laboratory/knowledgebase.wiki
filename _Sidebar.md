@@ -8,4 +8,4 @@
 - Git
 	- [[Git CLI]]
 - PLINK
-	- [[PLINK]]
+	- [[PLINK covariate file format]]

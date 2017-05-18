@@ -1,3 +1,4 @@
+```
 Database types:
 	Relational vs Dynamic: https://www.mongodb.com/nosql-explained
 
@@ -91,3 +92,4 @@ Transaction log (.ldf)
 
 
 		http://www.sqlskills.com/blogs/paul/important-change-vlf-creation-algorithm-sql-server-2014/
+```

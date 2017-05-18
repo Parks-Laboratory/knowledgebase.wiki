@@ -1,4 +1,4 @@
-Main Operations:
+```
 		SELECT
 			Retrieve data from database
 			Usage: 	SELECT <column1_name>, <column2_name>
@@ -126,3 +126,4 @@ Procedures:
 
 References
 	Joins: http://www.sql-join.com/
+```

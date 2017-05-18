@@ -1,7 +1,4 @@
-# Description:
-General information about interacting with Condor
-
-## Condor CLI:
+### General information about interacting with Condor
 (see http://research.cs.wisc.edu/htcondor/manual/current/11_Command_Reference.html)
 
 	condor_q

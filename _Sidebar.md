@@ -1,3 +1,11 @@
 - Condor
   - [Anatomy-of-a-log-file](Anatomy-of-a-log-file)
   - [CLI](CLI)
+- Database
+  - MSSMS
+    - [Tools.](Tools.)
+  - SQL
+- Git
+  - [CLI](CLI)
+- PLINK
+  - [PLINK](PLINK)

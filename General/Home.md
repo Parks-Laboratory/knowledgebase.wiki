@@ -1,0 +1,7 @@
+## Welcome to the Parks Lab knowledgebase wiki!
+
+The goal is to have a central location to share knowledge, be it details of a file format, steps taken to solving a bug, or anything else that would benefit others in the lab.
+
+Use [this Python script](https://github.com/bitmovin/github_wiki_index) on a local (i.e. after doing `git clone`) version of Wiki to automatically generate the Wiki's sidebar/table of contents.
+
+Make sure to give each .md file a unique name since even if you have your Wiki pages inside directories, GitHub will flatten the hierarchy when it present the Wiki to the user.

@@ -1,13 +1,14 @@
 - BASH
 	- [[bash commands]]
-	- [[bash functions]]
-	- [[IO in shell]]
 - Condor
 	- [[Anatomy of a log file]]
 	- [[Condor CLI]]
 - Database
 	- [[MSSMS Tools]]
 	- [[SQL]]
+- General
+	- [[Home]]
+	- [[Working-from-home]]
 - Git
 	- [[Git CLI]]
 - PLINK

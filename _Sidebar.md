@@ -1,9 +1,9 @@
 <details>
 <summary>Condor</summary><ul>
+<li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Condor_Anatomy-of-a-log-file">Anatomy-of-a-log-file</a></li>
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Condor_CLI">CLI</a></li>
 </ul></details>
 
-<li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Condor-Anatomy-of-a-log-file">Condor Anatomy of a log file</a></li>
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Git-CLI">Git CLI</a></li>
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Home">Home</a></li>
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/MSSMS-Tools">MSSMS Tools</a></li>

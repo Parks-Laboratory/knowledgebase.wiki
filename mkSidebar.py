@@ -17,36 +17,38 @@ def createSubHierarchy(root, path, filename):
 
 	createSubHierarchy(newRoot, path[1:], filename)
 
-def writeSubHierarchy(root, sidebar):
+def writeSubHierarchy(root, sidebar, wikiAddress):
 	for entry in sorted(root):
 		subEntry = root[entry]
 		# base case: root is file
 		if isinstance(subEntry, str):
-			sidebar.write('<li><a href="wiki/{}">{}</a></li>\n'.format(
-				subEntry.replace(' ', '-'),
+			sidebar.write('<li><a href="{}">{}</a></li>\n'.format(
+				wikiAddress + subEntry.replace(' ', '-'),
 				os.path.splitext(subEntry.split('_')[-1])[0]),
 			)
 		# normal case: root is directory
 		else:
 			sidebar.write('<details>\n<summary>{}</summary><ul>\n'.format(entry))
-			writeSubHierarchy(root[entry], sidebar)
+			writeSubHierarchy(root[entry], sidebar, wikiAddress)
 			sidebar.write('</ul></details>\n\n'.format(subEntry))
 
-def createHierarchy(startpath, ignoredFiles):
+def createHierarchy(startpath, ignoredFiles, wikiAddress):
 	root = {}
 	for f in os.listdir(startpath):
 		if f not in ignoredFiles:
 			createSubHierarchy(root, f.split('_'), f)
 
 	sidebar = open('_Sidebar.md', 'w')
-	writeSubHierarchy(root, sidebar)
+	writeSubHierarchy(root, sidebar, wikiAddress)
 	sidebar.close();
 
 
-createHierarchy('.',
+createHierarchy(
+	'.',
 	[
 		'.git',
 		'test',
 		sys.argv[0],
-	]
+	],
+	'https://github.com/Parks-Laboratory/knowledgebase/wiki/',
 )

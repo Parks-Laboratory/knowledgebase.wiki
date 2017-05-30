@@ -18,7 +18,7 @@ def createSubHierarchy(root, path, filename):
 	createSubHierarchy(newRoot, path[1:], filename)
 
 def writeSubHierarchy(root, sidebar):
-	for entry in root:
+	for entry in sorted(root):
 		subEntry = root[entry]
 		# base case: root is file
 		if isinstance(subEntry, str):

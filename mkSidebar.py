@@ -1,4 +1,5 @@
 import os
+import sys
 
 def createSubHierarchy(root, path, filename):
 	# base case: root is file
@@ -28,14 +29,15 @@ def writeSubHierarchy(root, sidebar):
 			writeSubHierarchy(root[entry], sidebar)
 			sidebar.write('<hr></details>\n\n'.format(subEntry))
 
-def createHierarchy(startpath):
+def createHierarchy(startpath, ignoredFiles):
 	root = {}
 	for f in os.listdir(startpath):
-		createSubHierarchy(root, f.split('_'), os.path.splitext(f)[0])
+		if f not in ignoredFiles:
+			createSubHierarchy(root, f.split('_'), os.path.splitext(f)[0])
 
 	sidebar = open('_Sidebar.md', 'w')
 	writeSubHierarchy(root, sidebar)
 	sidebar.close();
 
 
-createHierarchy('.')
+createHierarchy('.', [sys.argv[0]])

@@ -31,7 +31,7 @@ def writeSubHierarchy(root, sidebar):
 		subEntry = root[entry]
 		# base case: root is file
 		if isinstance(subEntry, str):
-			sidebar.write('[[{}]]\n'.format(subEntry))
+			sidebar.write('* [[{}]]\n'.format(subEntry))
 			print(entry)
 		# normal case: root is directory
 		else:

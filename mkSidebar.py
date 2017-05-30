@@ -37,7 +37,7 @@ def writeSubHierarchy(root, sidebar):
 		else:
 			sidebar.write('<details>\n<summary>{}</summary>\n'.format(entry))
 			writeSubHierarchy(root[entry], sidebar)
-			sidebar.write('</details>\n___\n'.format(subEntry))
+			sidebar.write('</details>\n***\n'.format(subEntry))
 
 	# 	print('file')
 	# 	return

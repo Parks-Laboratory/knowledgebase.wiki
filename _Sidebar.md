@@ -1,17 +1,17 @@
-[[PLINK covariate file format]]
-[[MSSMS Tools]]
 [[Git CLI]]
-[[test]]
-[[bash commands]]
+[[PLINK covariate file format]]
 [[Condor Anatomy of a log file]]
-[[Home]]
 [[SQL]]
+[[Home]]
+[[MSSMS Tools]]
+[[bash commands]]
 <details>
 <summary>Condor</summary>
 [[Condor_CLI]]
-</details>
-***
-[[R functions]]
+<hr></details>
+
+[[test]]
 [[.git]]
-[[mkSidebar]]
 [[Working-from-home]]
+[[R functions]]
+[[mkSidebar]]

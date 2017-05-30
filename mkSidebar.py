@@ -41,4 +41,4 @@ def createHierarchy(startpath, ignoredFiles):
 	sidebar.close();
 
 
-createHierarchy('.', [sys.argv[0]])
+createHierarchy('.', ['.git', sys.argv[0]])

@@ -22,7 +22,8 @@ def writeSubHierarchy(root, sidebar):
 		subEntry = root[entry]
 		# base case: root is file
 		if isinstance(subEntry, str):
-			sidebar.write('<ul><li>[[{}]]</li></ul>\n'.format(subEntry))
+			sidebar.write('<ul><li>[{}]({})</li></ul>\n'.format(
+				os.path.splitext(subEntry.split('_')[-1])[0], subEntry))
 		# normal case: root is directory
 		else:
 			sidebar.write('<details>\n<summary>{}</summary>\n'.format(entry))
@@ -33,7 +34,7 @@ def createHierarchy(startpath, ignoredFiles):
 	root = {}
 	for f in os.listdir(startpath):
 		if f not in ignoredFiles:
-			createSubHierarchy(root, f.split('_'), os.path.splitext(f)[0])
+			createSubHierarchy(root, f.split('_'), f)
 
 	sidebar = open('_Sidebar.md', 'w')
 	writeSubHierarchy(root, sidebar)

@@ -49,7 +49,7 @@ def writeSubHierarchy(root, sidebar):
 def createHierarchy(startpath):
 	root = {}
 	for f in os.listdir(startpath):
-		createSubHierarchy(root, f.split('_'), f)
+		createSubHierarchy(root, f.split('_'), os.path.splitext(f)[0])
 
 	print(root)
 

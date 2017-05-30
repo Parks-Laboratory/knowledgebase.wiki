@@ -1,16 +1,20 @@
-[[PLINK covariate file format.md]]
-[[MSSMS Tools.md]]
-[[Git CLI.md]]
+[[PLINK covariate file format]]
+[[MSSMS Tools]]
+[[Git CLI]]
 [[test]]
-[[bash commands.md]]
-[[Condor Anatomy of a log file.md]]
-[[Home.md]]
-[[SQL.md]]
+[[bash commands]]
+<details>
+<summary>mk</summary>
+[[mk_index]]
+</details>
+[[Condor Anatomy of a log file]]
+[[Home]]
+[[SQL]]
 <details>
 <summary>Condor</summary>
-[[Condor_CLI.md]]
+[[Condor_CLI]]
 </details>
-[[R functions.md]]
+[[R functions]]
 [[.git]]
-[[mkSidebar.py]]
-[[Working-from-home.md]]
+[[mkSidebar]]
+[[Working-from-home]]

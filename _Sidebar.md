@@ -12,3 +12,16 @@
 <li><a href="wiki/SQL.md">SQL</a></li>
 <li><a href="wiki/Working-from-home.md">Working-from-home</a></li>
 <li><a href="wiki/bash-commands.md">bash commands</a></li>
+<details>
+<summary>dir1</summary><ul>
+<details>
+<summary>dir2</summary><ul>
+<details>
+<summary>dir3</summary><ul>
+<li><a href="wiki/dir1_dir2_dir3_file1.md">file1</a></li>
+</ul></details>
+
+</ul></details>
+
+</ul></details>
+

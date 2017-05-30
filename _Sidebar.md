@@ -1,15 +1,15 @@
-<li>[MSSMS Tools](MSSMS Tools.md)</li>
-<li>[Git CLI](Git CLI.md)</li>
-<li>[Working-from-home](Working-from-home.md)</li>
-<li>[bash commands](bash commands.md)</li>
-<li>[SQL](SQL.md)</li>
-<li>[Condor Anatomy of a log file](Condor Anatomy of a log file.md)</li>
+[Condor Anatomy of a log file](Condor Anatomy of a log file.md)
+[Home](Home.md)
+[SQL](SQL.md)
 <details>
-<summary>Condor</summary><ul>
-<li>[CLI](Condor_CLI.md)</li>
-</ul></details>
+<summary>Condor</summary>
+[CLI](Condor_CLI.md)
+</details>
 
-<li>[Home](Home.md)</li>
-<li>[test](test)</li>
-<li>[R functions](R functions.md)</li>
-<li>[PLINK covariate file format](PLINK covariate file format.md)</li>
+[PLINK covariate file format](PLINK covariate file format.md)
+[bash commands](bash commands.md)
+[Git CLI](Git CLI.md)
+[MSSMS Tools](MSSMS Tools.md)
+[Working-from-home](Working-from-home.md)
+[R functions](R functions.md)
+[test](test)

@@ -26,7 +26,7 @@ def writeSubHierarchy(root, sidebar):
 		else:
 			sidebar.write('<details>\n<summary>{}</summary>\n'.format(entry))
 			writeSubHierarchy(root[entry], sidebar)
-			sidebar.write('</br></details>\n\n'.format(subEntry))
+			sidebar.write('</hr></details>\n\n'.format(subEntry))
 
 def createHierarchy(startpath):
 	root = {}

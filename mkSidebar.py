@@ -22,7 +22,7 @@ def writeSubHierarchy(root, sidebar):
 		subEntry = root[entry]
 		# base case: root is file
 		if isinstance(subEntry, str):
-			sidebar.write('<li><a href={}>{}<a></li>\n'.format(
+			sidebar.write('<li><a href={}>{}</a></li>\n'.format(
 				subEntry,
 				os.path.splitext(subEntry.split('_')[-1])[0]),
 			)

@@ -22,8 +22,8 @@ def writeSubHierarchy(root, sidebar):
 		subEntry = root[entry]
 		# base case: root is file
 		if isinstance(subEntry, str):
-			sidebar.write('<li><a href="{}">{}</a></li>\n'.format(
-				subEntry,
+			sidebar.write('<li><a href="wiki/{}">{}</a></li>\n'.format(
+				subEntry.replace(' ', '-'),
 				os.path.splitext(subEntry.split('_')[-1])[0]),
 			)
 		# normal case: root is directory
@@ -43,4 +43,10 @@ def createHierarchy(startpath, ignoredFiles):
 	sidebar.close();
 
 
-createHierarchy('.', ['.git', sys.argv[0]])
+createHierarchy('.',
+	[
+		'.git',
+		'test',
+		sys.argv[0],
+	]
+)

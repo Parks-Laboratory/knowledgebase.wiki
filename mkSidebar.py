@@ -23,7 +23,7 @@ def writeSubHierarchy(root, sidebar, wikiAddress):
 		# base case: root is file
 		if isinstance(subEntry, str):
 			sidebar.write('<li><a href="{}">{}</a></li>\n'.format(
-				wikiAddress + subEntry.replace(' ', '-'),
+				wikiAddress + os.path.splitext(subEntry)[0].replace(' ', '-'),
 				os.path.splitext(subEntry.split('_')[-1])[0]),
 			)
 		# normal case: root is directory

@@ -3,6 +3,6 @@
 The goal is to have a central location to share knowledge, be it details of a file format, tutorials for using some program/programming language, or anything else that would benefit others in the lab.
 
 ### Tips
-1. Use [this Python script](https://github.com/bitmovin/github_wiki_index) on a local (i.e. after doing `git clone`) version of Wiki to automatically generate the Wiki's sidebar/table of contents.
+1. Underscores are used to create the nesting in the sidebar and each file must have a unique name because the python script assumes the files exist in a flat file structure (and because even if you have your Wiki pages inside directories, GitHub will flatten the hierarchy when it presents the Wiki to the user). The page named DB_MSSMS_Tools appears in the sidebar as DB/MSSMS/Tools, where Tools is stored by GitHub as Tools.md.
 
-1. Make sure to give each .md file a unique name since even if you have your Wiki pages inside directories, GitHub will flatten the hierarchy when it presents the Wiki to the user.
+1. Use [this Python script](https://github.com/Parks-Laboratory/knowledgebase) on a local (i.e. after doing `git clone`) version of Wiki to automatically generate the Wiki's sidebar/table of contents.

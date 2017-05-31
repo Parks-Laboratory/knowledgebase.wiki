@@ -43,3 +43,46 @@ part2="catenate"
 x=$part1$part2
 echo $x            # displays "concatenate"
 ```
+
+## If Conditions
+```sh
+num=1
+if [ $num -eq 1 ]; then
+	echo Integers use \"-eq\" and syntactically-similar operators
+else
+	echo Will not print
+fi
+```
+
+```sh
+if [ ]; then
+	echo Will not print
+fi
+```
+
+```sh
+if [ 0 ]; then
+	echo 0 evaluates to true
+fi
+```
+
+```sh
+if [ 1 ]; then
+	echo 1 also evaluates to true
+fi
+```
+
+```sh
+str="Hello"
+if [ $str == "Hello" ]; then
+	echo Strings are compared with \"==\"
+else
+	echo Will not print
+fi
+```
+
+```sh
+if [[ 0 && 0 ]]; then
+	echo "Use double-brackets, [[ ]] when using logical operators lik &&"
+fi
+```

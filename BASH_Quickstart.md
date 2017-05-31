@@ -35,6 +35,14 @@ if [ $# -ne $numExpectedArgs ]; then
 fi
 ```
 
+## Control flow
+```sh
+# loop over arguments
+for i in $*; do
+	echo $i
+done
+```
+
 ## Operations
 String concatenation:
 ```sh

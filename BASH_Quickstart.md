@@ -20,6 +20,13 @@ if [ ! -f foo ]; then
 fi
 ```
 
+Is variable defined?
+```sh
+if [ -z foo ]; then
+	echo "variable not defined"
+fi
+```
+
 Are correct number arguments given?
 ```sh
 numExpectedArgs=1
@@ -28,9 +35,11 @@ if [ $# -ne $numExpectedArgs ]; then
 fi
 ```
 
-Is variable defined?
+## Operations
+String concatenation:
 ```sh
-if [ -z "$var" ]; then
-	echo "variable not defined"
-fi
+part1="con"
+part2="catenate"
+x=$part1$part2
+echo $x            # displays "concatenate"
 ```

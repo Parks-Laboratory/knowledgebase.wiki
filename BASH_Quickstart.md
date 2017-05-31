@@ -15,7 +15,18 @@ fi
 
 Does a file exist?
 ```sh
-if [ ! -f $1 ]; then
+if [ ! -f foo ]; then
     echo "file not found"
+fi
+```
+
+Are correct number arguments given?
+```sh
+numExpectedArgs=1
+if [ $# -ne $numExpectedArgs ]; then
+	echo Usage: $0 some_arg
+	exit
+else
+	echo Correct num args given
 fi
 ```

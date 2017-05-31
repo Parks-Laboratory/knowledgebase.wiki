@@ -24,7 +24,7 @@ def writeSubHierarchy(root, sidebar, wikiAddress):
 		# base case: root is file
 		if isinstance(subEntry, str):
 			looseFiles.append('<li><a href="{}">{}</a></li>\n'.format(
-				wikiAddress + os.path.splitext(subEntry)[0].replace(' ', '-'),
+				wikiAddress + os.path.splitext(subEntry)[0],
 				os.path.splitext(subEntry.split('_')[-1])[0]),
 			)
 		# normal case: root is directory

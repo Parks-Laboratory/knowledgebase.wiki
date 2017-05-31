@@ -26,7 +26,7 @@
 
 <details>
 <summary>PLINK</summary><ul>
-<li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/PLINK_covariate-file-format">covariate file format</a></li>
+<li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/PLINK_covariate file format">covariate file format</a></li>
 </ul></details>
 
 <details>

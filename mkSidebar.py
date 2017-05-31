@@ -18,11 +18,12 @@ def createSubHierarchy(root, path, filename):
 	createSubHierarchy(newRoot, path[1:], filename)
 
 def writeSubHierarchy(root, sidebar, wikiAddress):
+	looseFiles = []
 	for entry in sorted(root):
 		subEntry = root[entry]
 		# base case: root is file
 		if isinstance(subEntry, str):
-			sidebar.write('<li><a href="{}">{}</a></li>\n'.format(
+			looseFiles.append('<li><a href="{}">{}</a></li>\n'.format(
 				wikiAddress + os.path.splitext(subEntry)[0].replace(' ', '-'),
 				os.path.splitext(subEntry.split('_')[-1])[0]),
 			)
@@ -31,6 +32,7 @@ def writeSubHierarchy(root, sidebar, wikiAddress):
 			sidebar.write('<details>\n<summary>{}</summary><ul>\n'.format(entry))
 			writeSubHierarchy(root[entry], sidebar, wikiAddress)
 			sidebar.write('</ul></details>\n\n'.format(subEntry))
+	sidebar.writelines(looseFiles)
 
 def createHierarchy(startpath, ignored, wikiAddress):
 	root = {}

@@ -24,7 +24,6 @@
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Git_CLI">CLI</a></li>
 </ul></details>
 
-<li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Home">Home</a></li>
 <details>
 <summary>PLINK</summary><ul>
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/PLINK_covariate-file-format">covariate file format</a></li>
@@ -35,4 +34,5 @@
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/R_functions">functions</a></li>
 </ul></details>
 
+<li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Home">Home</a></li>
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Working-from-home">Working-from-home</a></li>

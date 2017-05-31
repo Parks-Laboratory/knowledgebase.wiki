@@ -42,3 +42,4 @@
 
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Home">Home</a></li>
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Working-from-home">Working-from-home</a></li>
+<li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/update">update</a></li>

@@ -1,6 +1,7 @@
 <details>
 <summary>BASH</summary><ul>
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/BASH_Commands">Commands</a></li>
+<li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/BASH_Quickstart">Quickstart</a></li>
 </ul></details>
 
 <details>

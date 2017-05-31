@@ -24,6 +24,13 @@ Are correct number arguments given?
 ```sh
 numExpectedArgs=1
 if [ $# -ne $numExpectedArgs ]; then
-	exit
+	echo "incorrect number args given"
+fi
+```
+
+Is variable defined?
+```sh
+if [ -z "$var" ]; then
+	echo "variable not defined"
 fi
 ```

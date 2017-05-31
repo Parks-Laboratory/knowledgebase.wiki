@@ -1,3 +1,4 @@
+<!-- --- title: My page title -->
 ```
 Primary operations:
 	SELECT

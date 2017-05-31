@@ -32,10 +32,10 @@ def writeSubHierarchy(root, sidebar, wikiAddress):
 			writeSubHierarchy(root[entry], sidebar, wikiAddress)
 			sidebar.write('</ul></details>\n\n'.format(subEntry))
 
-def createHierarchy(startpath, ignoredFiles, wikiAddress):
+def createHierarchy(startpath, ignored, wikiAddress):
 	root = {}
 	for f in os.listdir(startpath):
-		if f not in ignoredFiles:
+		if f not in ignored:
 			createSubHierarchy(root, f.split('_'), f)
 
 	sidebar = open('_Sidebar.md', 'w')
@@ -44,11 +44,11 @@ def createHierarchy(startpath, ignoredFiles, wikiAddress):
 
 
 createHierarchy(
-	'.',
-	[
+	startpath='.',
+	ignored=[
 		'.git',
 		'test',
 		sys.argv[0],
 	],
-	'https://github.com/Parks-Laboratory/knowledgebase/wiki/',
+	wikiAddress='https://github.com/Parks-Laboratory/knowledgebase/wiki/',
 )

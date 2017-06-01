@@ -8,7 +8,7 @@
 
 <details>
 <summary>Condor</summary><ul>
-<li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Condor_Anatomy of a log file">Anatomy of a log file</a></li>
+<li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Condor_Anatomy-of-a-log-file">Anatomy-of-a-log-file</a></li>
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Condor_CLI">CLI</a></li>
 </ul></details>
 

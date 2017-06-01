@@ -1,3 +1,7 @@
+_**add**_
+* stage changes to be committed
+  * `git add <file 1> <file 2> ...`
+
 _**branch**_
 * create a new branch off of current branch
   * `git branch <new branch name>`
@@ -43,15 +47,21 @@ _**rm**_
 * keep file, but tell git not to manage it anymore
   * `git rm --cached <file>`
 	
-remote
-	-v
-		shows remote branches used for fetch and push
-	rename <old remote name> <new remote name>
-	add <new remote name> <URL of git repo>
-	remove <existing remote name> <URL of git repo>
-revert
+_**remote**_
+* show remote branches used for fetch and push
+  * `git remote -v`
+* define a remote repo
+  * `git add <new remote name> <URL of git repo>`
+* remove a remote repo
+  * `git remove <existing remote name> <URL of git repo>`
+
+_**rename**_
+* `git rename <old remote name> <new remote name>`
+
+_**revert**_
 	e.g. git revert m1 2220a9fb65af1ac1626fe55d532b7ad231ab5734
 	not sure what "m1" does, but the bit after that is the SHA for the merge
 	that is to be undone (GitHub desktop has a copySHA button for every commit)
-status
+
+_**status**_
 	compare uncommited changes to local repository

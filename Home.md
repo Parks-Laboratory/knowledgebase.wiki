@@ -1,6 +1,6 @@
 ## Welcome to the Parks Lab knowledgebase wiki!
 
-The goal is to have a central location to share knowledge, be it details of a file format, tutorials for using some program/programming language, or anything else that would benefit others in the lab.
+The goal is to have a central location to share knowledge, be it details of a file format, tutorials for using some program/programming language, or anything else that you've learned/found useful/think would benefit others in the lab.
 
 ### Updating the sidebar/navigation pane
 1. Follow the instructions [here](https://github.com/Parks-Laboratory/knowledgebase) to regenerate the wiki's sidebar/table of contents after renaming/adding/removing page(s) makes it out-of-date. The relevant scripts are already included in the wiki's repo for convenience.

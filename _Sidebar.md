@@ -30,6 +30,7 @@
 </ul></details>
 
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Git_CLI">CLI</a></li>
+<li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Git_Concepts">Concepts</a></li>
 </ul></details>
 
 <details>

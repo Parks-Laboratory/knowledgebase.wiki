@@ -1,47 +1,48 @@
-```
-branch 
-	git branch d <branch>  
-		to delete branch, make sure to merge first, then push to remove  
-	git push <remote name e.g. origin> delete <remote branch name>  
-		delete remote branch
-	Rename git branch locally and remotely:
-		git branch m old_branch new_branch         # Rename branch locally
-		git push origin :old_branch                 # Delete the old branch
-		git push --set-upstream origin new_branch   # Push the new branch, set local branch to track the new remote
-diff
-	compare working copy to copy in repository
-	
-	git diff origin/master
-		compare working copy to copy in remote repo
-	git diff <some prefix of commit hash 1> <some prefix of commit hash 2>
-		compare 2 commits, can substitute HEAD for hash
-fetch
-	udpate local repo with information on commits to remote
-fork
-	when using someone else's project as starting point or when
-	making major changes w/o risk of messing things up
+_**branch**_
+* create a new branch off of current branch
+  * `git branch <new branch name>`
+* delete a *local* branch, make sure to merge first
+  * `git branch -d <branch>`
+* delete a *remote* branch
+  * `git push <remote name e.g. origin> delete <remote branch name>`
+* rename git branch locally and remotely:
+  1. `git branch m old_branch new_branch`         # Rename branch locally
+  1. `git push origin :old_branch`                 # Delete the old branch
+  1. `git push --set-upstream origin new_branch`   # Push the new branch, set local branch to track the new remote
+
+_**diff**_ - compare working copy to copy in local repository
+* compare working copy to copy in remote repo	
+  * `git diff origin/master`
+* compare 2 commits
+  * `git diff <some prefix of commit hash 1> <some prefix of commit hash 2>`
+		
+_**fetch**_ - udpate local repo with information on commits to remote
+
+_**fork**_
+* when using someone else's project as starting point or when making major changes w/o risk of messing things up
 	https://help.github.com/articles/forkarepo/
-merge
-	git checkout <parent of branchtobemerged>
-	git merge <branchtobemerged>
-	merge into fork
-		https://help.github.com/articles/merginganupstreamrepositoryintoyourfork/
-		default behavior affects only files that exist in both branches
-	Troubleshooting:
-		may need to merge parent branch into subbranch instead of other way around
-pull
-	request changes made in a childbranch be fetched and
-	merged into parentbranch/remotebranch
-	after pulling, there may be conflicting changed
-	(denoted by:
-		<<<<<<< HEAD/parent
-		line in parent
-		=======
-		conflicting line in child
-		>>>>>>> brancha/child
-	which must be reconciled and committed before the merge can be completed)
-rm --cached <file>
-	keep file, but tell git not to manage it anymore
+
+_**merge**_
+* `git checkout <parent of branchtobemerged>`
+* `git merge <branch to be merged>`
+  * troubleshooting:
+    * may need to merge parent branch into subbranch instead of other way around
+
+_**pull**_ - request changes made in a childbranch be fetched and merged into parentbranch/remotebranch  
+After pulling, there may be conflicting changes, denoted by:
+```
+<<<<<<< HEAD/parent
+line in parent
+=======
+conflicting line in child
+>>>>>>> brancha/child
+```
+These conflicts must be reconciled and committed before the merge can be completed.
+
+_**rm**_
+* keep file, but tell git not to manage it anymore
+  * `git rm --cached <file>`
+	
 remote
 	-v
 		shows remote branches used for fetch and push
@@ -51,7 +52,6 @@ remote
 revert
 	e.g. git revert m1 2220a9fb65af1ac1626fe55d532b7ad231ab5734
 	not sure what "m1" does, but the bit after that is the SHA for the merge
-	that is to be undone (Github desktop has a copySHA button for every commit)
+	that is to be undone (GitHub desktop has a copySHA button for every commit)
 status
 	compare uncommited changes to local repository
-```

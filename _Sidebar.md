@@ -43,15 +43,6 @@
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/R_functions">functions</a></li>
 </ul></details>
 
-<details>
-<summary>blah</summary><ul>
-<details>
-<summary>blah</summary><ul>
-<li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/blah_blah_blah">blah</a></li>
-</ul></details>
-
-</ul></details>
-
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Home">Home</a></li>
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/Working-from-home">Working-from-home</a></li>
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/update">update</a></li>

@@ -11,7 +11,6 @@
 <details>
 <summary>001: Job executing</summary>
 <pre>
-	
 001 (82549230.000.000) 03/03 15:13:33 Job executing on host: <131.225.189.241:64433?CCBID=128.104.100.30:9640%3faddrs%3d128.104.100.30-9640#2895865&addrs=131.225.189.241-64433&noUDP>
 </pre>
 </details>

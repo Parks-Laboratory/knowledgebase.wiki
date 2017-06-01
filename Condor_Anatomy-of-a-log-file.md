@@ -1,5 +1,5 @@
 ## Condor log files codes
-(see http://research.cs.wisc.edu/htcondor/manual/v7.6.2/2_6Managing_Job.html#SECTION00363000000000000000)
+([see the manual](http://research.cs.wisc.edu/htcondor/manual/v7.6.2/2_6Managing_Job.html#SECTION00366000000000000000))
 
 <details>
 <summary>000: Job submitted</summary>

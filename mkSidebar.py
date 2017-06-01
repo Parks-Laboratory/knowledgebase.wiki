@@ -51,6 +51,7 @@ createHierarchy(
 		'.git',
 		'test',
 		'update',
+		'update.cmd',
 		sys.argv[0],
 	],
 	wikiAddress='https://github.com/Parks-Laboratory/knowledgebase/wiki/',

@@ -98,9 +98,9 @@ echo $x            # concatenate
 
 Math:
 ```sh
-x=6
+x=7
 y=3
-echo $(($x/$y))
+echo $(($x/$y))    # 2
 ```
 
 ## Writing to a file
@@ -109,12 +109,18 @@ newFile="foo"
 
 # writes the lines b/n the two "EOF" delimiters
 cat > $newFile << EOF
-echo args: \$*       # some args
+echo args: \$*       # args: some args 
+                     # (Note: $* must be escaped so that it is not evaluated before being written to file)
 EOF
 
 # executes script that was just written to file
 ./$newFile some args
 ```
+
+## Builtin variables
+$0 |  path to current script
+$1,$2,... |
+$? | exit code of last program to run
 
 ## Miscellaneous
 ### Date and time

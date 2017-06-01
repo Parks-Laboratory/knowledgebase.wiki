@@ -121,9 +121,9 @@ EOF
 Builtin | Description
 ------------ | -------------
 $0 | path to current script
-$1,$2,... | access 1st, 2nd, ... command line arguments
-$* | holds all parameters or arguments passed to the function
-$# | holds the number of positional parameters passed to the function
+$1,$2,... | access 1st, 2nd, ... arguments
+$* | holds all arguments
+$# | holds the number of arguments
 $? | exit code of last program to run
 
 ## Miscellaneous

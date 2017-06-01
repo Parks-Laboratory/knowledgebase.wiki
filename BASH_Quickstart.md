@@ -36,6 +36,7 @@ fi
 ```
 
 ## Control flow
+For loop
 ```sh
 # loop over arguments
 for i in $*; do
@@ -43,16 +44,7 @@ for i in $*; do
 done
 ```
 
-## Operations
-String concatenation:
-```sh
-part1="con"
-part2="catenate"
-x=$part1$part2
-echo $x            # displays "concatenate"
-```
-
-## If Conditions
+If Conditions
 ```sh
 num=1
 if [ $num -eq 1 ]; then
@@ -93,4 +85,13 @@ fi
 if [[ 0 && 0 ]]; then
 	echo "Use double-brackets, [[ ]] when using logical operators lik &&"
 fi
+```
+
+## Operators
+String concatenation:
+```sh
+part1="con"
+part2="catenate"
+x=$part1$part2
+echo $x            # displays "concatenate"
 ```

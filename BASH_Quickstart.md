@@ -1,4 +1,4 @@
-## Checks
+## Code snippets
 Is a program installed?
 ```sh
 if [ ! -x "$(command -v foo)" ]; then
@@ -93,5 +93,35 @@ String concatenation:
 part1="con"
 part2="catenate"
 x=$part1$part2
-echo $x            # displays "concatenate"
+echo $x            # concatenate
+```
+
+Math:
+```sh
+x=6
+y=3
+echo $(($x/$y))
+```
+
+## Writing to a file
+```sh
+newFile="foo"
+
+# writes the lines b/n the two "EOF" delimiters
+cat > $newFile << EOF
+echo args: \$*       # some args
+EOF
+
+# executes script that was just written to file
+./$newFile some args
+```
+
+## Miscellaneous
+### Date and time
+```sh
+echo  $(date +"%T")       # e.g. 10:42:08
+```
+
+```sh
+echo  $(date)       # e.g. Thu, Jun 1, 2017 10:42:16 AM
 ```

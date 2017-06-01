@@ -50,6 +50,7 @@ createHierarchy(
 	ignored=[
 		'.git',
 		'test',
+		'update',
 		sys.argv[0],
 	],
 	wikiAddress='https://github.com/Parks-Laboratory/knowledgebase/wiki/',

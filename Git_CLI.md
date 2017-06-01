@@ -40,15 +40,6 @@ pull
 		conflicting line in child
 		>>>>>>> brancha/child
 	which must be reconciled and committed before the merge can be completed)
-process
-	init repo
-	branch
-	(make changes)
-	pull request
-	confirm pull request and merge changes in master branch
-protected branch
-	cannot be deleted, can't be force-pushed, pull-requests must pass
-	continuous integration status check before they can be merged into it
 rm --cached <file>
 	keep file, but tell git not to manage it anymore
 remote

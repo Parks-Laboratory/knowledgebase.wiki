@@ -7,6 +7,6 @@ The goal is to have a central location to share knowledge, be it details of a fi
 
 1. Underscores are used to create the nesting in the sidebar and each file must have a unique name because the python script assumes the files exist in a flat file structure (and because even if you have your Wiki markdown pages organized in directories, GitHub will flatten the hierarchy when it presents the Wiki to the user, making some pages inaccessible). 
 
-After running the puthon script, the page named DB_MSSMS_Tools appears in the sidebar as DB/MSSMS/Tools, where Tools is stored by GitHub as Tools.md.
+After running the puthon script, the page named DB_MSSMS_Tools appears in the sidebar as DB/MSSMS/Tools, where DB_MSSMS_Tools is stored by GitHub as DB_MSSMS_Tools.md.
 
 

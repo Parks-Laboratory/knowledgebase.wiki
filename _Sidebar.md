@@ -35,6 +35,11 @@
 
 <details>
 <summary>PLINK</summary><ul>
+<details>
+<summary>File-format</summary><ul>
+<li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/PLINK_File-format_pheno">pheno</a></li>
+</ul></details>
+
 <li><a href="https://github.com/Parks-Laboratory/knowledgebase/wiki/PLINK_covariate file format">covariate file format</a></li>
 </ul></details>
 
